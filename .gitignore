@@ -1,0 +1,57 @@
+# ===== 数据 / 产物 =====
+# 抓取到的 Discord 原始消息（含用户内容，敏感）
+*.json
+# 分析报告（含用户画像，敏感）
+*.xlsx
+# 临时图表
+_d*.png
+dim_charts_*/
+
+# ===== 凭证 / 密钥 =====
+.env
+.env.*
+secrets.*
+*token*.txt
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
